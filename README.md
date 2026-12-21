@@ -1,5 +1,5 @@
 # spotphone
----
+
 title: SpotPhone
 aliases:
   - SpotPhone
